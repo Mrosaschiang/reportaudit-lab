@@ -1,29 +1,60 @@
-## Issue relacionado
+## 🔗 Linked issue
+<!-- Indica el Issue relacionado. -->
+Closes #
 
-<!-- Closes #N  (el PR cerrará el Issue automáticamente al fusionarse) -->
+## 📝 Summary
+<!-- Explica el problema y la solución en inglés. -->
 
-## Qué cambia y por qué
+## 🔄 Type of change
+- [ ] `fix` — bug fix
+- [ ] `feat` — new feature
+- [ ] `refactor` — internal change
+- [ ] `perf` — performance improvement
+- [ ] `test` — tests added or changed
+- [ ] `docs` — documentation only
+- [ ] `build` / `ci` — dependencies or pipeline
+- [ ] BREAKING CHANGE
 
-<!-- Una o dos frases: el problema que existía y cómo lo resuelve este cambio -->
+## 📋 What changed
+<!-- Describe los cambios técnicos. -->
+-
 
-## Hallazgos que resuelve (si aplica)
+## 🛡️ Security & supply-chain impact
+- [ ] No new dependencies, or each dependency is justified.
+- [ ] All required checks are green.
+- [ ] No secrets, tokens or personal data in code or logs.
+- [ ] SBOM regenerated if dependencies changed.
 
-| Herramienta que lo detectó | Regla / CVE | Archivo:línea | Clasificación (SAST / SCA / Secreto) | Severidad |
-|---|---|---|---|---|
-|  |  |  |  |  |
+**Findings addressed**
 
-## Evidencia de verificación
+| ID | Detected by | Rule / CVE | File:line | Category | Severity | Resolution |
+|---|---|---|---|---|---|---|
+| | | | | | | |
 
-<!-- Qué ejecutaste DESPUÉS del cambio para comprobar que funciona y que el hallazgo desapareció -->
+**Accepted risks**
+<!-- Enlace al VEX cuando corresponda. -->
 
-## Decisiones justificadas (VEX / riesgo aceptado)
+**Credentials to rotate**
+<!-- Indica las credenciales que deben rotarse. -->
 
-<!-- Si algún hallazgo NO se corrige, explica por qué no es explotable y enlaza el documento VEX -->
+## 🏗️ Design decisions
+- **Approach and why:**
+- **Alternatives discarded:**
 
-## Checklist del autor
+## 👀 How to review
+1.
 
-- [ ] El título del PR sigue Conventional Commits (`tipo(ámbito): descripción`)
-- [ ] Volví a ejecutar la herramienta que detectó cada hallazgo y ya no aparece (o quedó justificado)
-- [ ] No añadí ningún secreto nuevo al repositorio
-- [ ] `python app/servicio.py` sigue arrancando y respondiendo
-- [ ] Los checks del pipeline están en verde
+## 🧪 Testing & evidence
+- [ ] Tested locally.
+- [ ] `pre-commit run --all-files` passes.
+- [ ] Evidence attached in `docs/evidencias/`.
+
+## ⚠️ Risks & rollback
+<!-- Explica cómo revertir el cambio. -->
+
+## ✅ Author checklist
+- [ ] I self-reviewed the diff.
+- [ ] Small PR about a single topic.
+- [ ] PR title follows Conventional Commits.
+- [ ] Comments explain why, not what.
+- [ ] If AI was used, I reviewed and understand every line.
